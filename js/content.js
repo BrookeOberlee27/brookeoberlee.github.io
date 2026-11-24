@@ -213,6 +213,7 @@
             media: [
               MAKER.m("Slide10Lathe.jpeg", "CNC lathe", "CNC lathe in the Makerspace"),
               MAKER.m("YoutubePhoto.png", " ", "Youtube photo"),
+              MAKER.m("TrainingManualMill.jpeg", "Training part for manual mill in progress", "training part"),
               MAKER.m("Slide10Tramming.MOV", "Tramming the vise on the CNC mill as part of regular maintenance duties")
             ]
           }
