@@ -41,7 +41,7 @@
       intro: [
         "Senior majoring in Mechanical Engineering with a minor in Environmental Science",
         "Commonwealth honors student at UMass Amherst",
-        "Graduating Spring 2027"
+        "Graduating spring 2027"
       ],
       headshot: HOBBY.p("Slide1Headshot.jpg"),
       headshotAlt: "Brooke Oberlee smiling outdoors in front of tall pine trees",
@@ -310,14 +310,14 @@
         id: "bioprinter",
         title: "Bioprinter",
         role: "Building a novel, patented bioprinter, 2024 to 2026",
-        summary: "Integrating a recoating system into a FRESH bioprinter to increase print volumes and improve print accuracy. Our bioprinter, \"re-Fresh,\" placed first in the 2025 UMass Tech Challenge.",
+        summary: "Integrated a recoating system into a FRESH bioprinter to increase print volumes and improve print accuracy. Our bioprinter, \"re-Fresh,\" placed first in the 2025 UMass Tech Challenge.",
         tags: ["SolidWorks", "Fusion 360 CAM", "CNC Machining and Plasma Cutting", "Firmware Configuration"],
         hero: BIO.p("Slide18BioprinterRender.png"),
         heroAlt: "Render of the re-Fresh bioprinter with a support bath and recoating system",
         sections: [
           {
             title: "Building a bioprinter, 2024 to 2026",
-            intro: "Integrating a recoating system into a FRESH bioprinter to increase print volumes (deeper support baths) and improve print accuracy.",
+            intro: "Integrated a recoating system into a FRESH bioprinter to increase print volumes (deeper support baths) and improve print accuracy.",
             bullets: [
               "Longer, unreinforced needles cause unwanted needle deflection at higher speeds",
               "The recoating system allows us to build the support matrix (bath) and the bioink construct layer by layer",
@@ -361,7 +361,7 @@
         id: "kneevive",
         title: "MedTech: KneeVive",
         role: "KneeVive, 2023 to 2024",
-        summary: "Building an at-home, affordable osteoarthritis symptom-mitigation device that applies daily vertical traction therapy. Won over $2,000 in the 2024 UMass Tech Challenge.",
+        summary: "Developed an at-home, affordable osteoarthritis symptom-mitigation device that applies daily vertical traction therapy. Won over $2,000 in the 2024 UMass Tech Challenge.",
         tags: ["Sensing and Actuation", "3D Printing", "OnShape", "Arduino"],
         hero: KNEE.p("Slide31KneeViveBootPrototype.png"),
         heroAlt: "KneeVive prototype built on a walking boot with a thigh plate mounted above",
@@ -469,7 +469,7 @@
         id: "sdp",
         title: "Senior Design Project: An Automated Hardware Sorter",
         role: "Design Lead, Fall 2026 (Ongoing)",
-        summary: "Designed, built, and integrated a dual lane, variable speed conveyor system for an automatic hardware sorter.",
+        summary: "Designed, built, and integrated a dual-lane, differential-speed conveyor system for an automatic hardware sorter.",
         tags: ["Dynamic System Design", "Conveyor Analysis", "Prototyping"],
         hero: SDP.p("ConveyorFirstPrototype.jpg"),
         heroAlt: "Initial prototype",
@@ -493,7 +493,7 @@
                 text: "Lead for singulation and separation subsystem",
                 sub: [
                   "Since the input hardware is of varying size and shape, most existing manufacturing methods to separate individual pieces will not apply.",
-                  "The dual lane, variable speed conveyor: Two adjacent conveyor belts, separated by a thin, sub flush dividing wall, run at different speeds. Hardware is deposited onto the first conveyor belt and pushed onto the second belt by a fixed pusher plate mounted to the conveyor frame. The downstream second conveyor belt is moving at a higher speed and picks up each hardware component much faster, allowing the differences in speeds to pull items apart.",
+                  "The dual-lane, differential-speed conveyor: Two adjacent conveyor belts, separated by a thin, sub flush dividing wall, run at different speeds. Hardware is deposited onto the first conveyor belt and pushed onto the second belt by a fixed pusher plate mounted to the conveyor frame. The downstream second conveyor belt is moving at a higher speed and picks up each hardware component much faster, allowing the differences in speeds to pull items apart.",
                   "Co-led analysis to determine belt speeds and tension, shaft sizes, motor torque and speed requirements",
                   "Designed custom 3D-printed brackets, bearing mounts, dividers, channels, and motor rollers; integrated t-slotted extrusion, bearings, shafts, tensioning hardware, and belts into full assembly.",
                   "Designed a second iteration to use only one motor and drive the second belt through a belt-pulley transmission.",
@@ -684,7 +684,7 @@
       HOBBY.m("Slide33Pottery.jpeg", "I recently took a wheel throwing pottery class and loved it!"),
       HOBBY.m("Slide33BlueBowl.jpeg", "", "Blue glazed pottery bowl held over a carpet"),
       HOBBY.m("Slide33Dog.jpg", "Traveling! In January 2026 I volunteered on a bamboo farm in Greece", "Dog resting in a green field on a farm with hills behind"),
-      HOBBY.m("Slide33Sushi.jpeg", "...and made my first sushi rolls. I'm learning how to cook and am always willng to try a new recipe!")
+      HOBBY.m("Slide33Sushi.jpeg", "...and tried making kimbap for the first time. I'm learning how to cook and am always willng to try a new recipe!")
     ],
 
     /* Slide: Skills and contact information */
