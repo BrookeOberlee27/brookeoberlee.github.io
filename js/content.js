@@ -207,7 +207,7 @@
           {
             title: "What I do",
             bullets: [
-              "Repair and advise on student projects related to the CNC mill, CNC lathe, manual mill, 3D printers, and laser cutter",
+              "Advise on student projects related to the CNC mill, CNC lathe, manual mill, 3D printers, and laser cutter",
               "Co-lead for CNC lathe operations"
             ],
             media: [
@@ -410,7 +410,7 @@
             title: "Polymer Science and Engineering",
             bullets: [
               "Mechanical recycling of PET (polyethylene terephthalate) is inefficient. Biodegradation is a promising alternative.",
-              "Using high-throughput and automated protocol development to screen for PET degradation enzymes",
+              "Using high-throughput and automated protocol development to screen for PET-degrading enzymes",
               "Modulating crystallinity and controlling for surface area of PET nanoparticles to characterize how enzymatic structure affects activity, stability, and selectivity"
             ],
             media: [
@@ -477,6 +477,7 @@
           {
             title: "Project overview",
             bullets: [
+              "Five person engineering team project",
               "Developing a automated hardware sorting system for makerspaces, hobbyists, and small machine shops that uses computer vision to identify and sort fasteners from a mixture.",
               "Automatic hardware sorters are available, but they are optimized for high-throughput, industrial spaces. Our device is designed for educational spaces: it\'s compact, affordable, accessible, and safe. Existing, small-scale hardware sorting devices have a limited range of hardware they can sort because they leverage purely mechanical methods for sorting (i.e. sorting based on differences in mass, size, and shape)."
             ],
@@ -535,6 +536,7 @@
           {
             title: "Manufacturing class project",
             bullets: [
+              "Five person engineering team",
               "Goal: design and machine five aluminum standoff mounts for a PCB fixture assembly",
               "Apply GD&T standards to inspection drawings",
               "Determine the appropriate order of operations, tooling specifications, and fixturing",
@@ -562,6 +564,7 @@
           {
             title: "Wrench class project",
             bullets: [
+              "Four person engineering team"
               "Goal: design, fabricate, and test a lightweight wrench capable of 290 lb-in torque",
               "Use MATLAB to calculate initial stresses for different shaft cross sections and loading cases",
               {
