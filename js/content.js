@@ -528,7 +528,7 @@
             media: [
               SDP.m("ConveyorFirstPrototype.jpg", "Initial prototype", "Initial prototype SDP"),
               SDP.m("SecondBeltTesting.MOV", "Testing of the second belt", "Video of the second belt"),
-              SDP.m("Belts running.MOV", "Timing belt tension was adjusted by altering the shaft distances and adding an idley pulley to prevent jumping. There are gaps on either side of the belts because the posts are not secured. Overall, the system needs to be more rigid.", "Video of timing belt"),
+              SDP.m("Belts running.MOV", "Timing belt tension was adjusted by altering the shaft distances and adding an idley pulley to prevent jumping. There were gaps on either side of the belts because the posts were not secured. Overall, the system needed to be more rigid.", "Video of timing belt"),
               SDP.m("With feeder.mp4", "Both the feeder and the conveyor are bolted to a board to provide more rigidity. Fences and a slide are on to guide the fasteners.", "Video of initial testing"),
               SDP.m("Washers.mov", "We increased the clearance on the underside of the fences to let the belt seam through, but washers are slipping under as well.", "Video of washer problem"),
               SDP.m("Hooks.MOV", "The 3D-printed fences were deflecting, so we added hooks to hold them down. We later added brushes to the undersides of the fences to catch washers.", "Video of the hooks on fences"),
