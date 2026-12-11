@@ -477,7 +477,7 @@
           {
             title: "Project overview",
             bullets: [
-              "Five person engineering team project",
+              "Five person team for our mechanical engineering capston",
               "Developing a automated hardware sorting system for makerspaces, hobbyists, and small machine shops that uses computer vision to identify and sort fasteners from a mixture.",
               "Automatic hardware sorters are available, but they are optimized for high-throughput, industrial spaces. Our device is designed for educational spaces: it\'s compact, affordable, accessible, and safe. Existing, small-scale hardware sorting devices have a limited range of hardware they can sort because they leverage purely mechanical methods for sorting (i.e. sorting based on differences in mass, size, and shape)."
             ],
@@ -503,7 +503,7 @@
               }
             ],
             media: [
-              SDP.m("FullCAD.png", "Full assembly of hardware sorter. The four subsystems include (1) vibratory linear feeder to move hardware from the receptacle to the conveyor system (2) dual lane, variable speed conveyor system with channels to corral hardware into a single file line and separate each component (3) global shutter camera system to identify hardware and (4) rotating pie to collect each piece of hardware.", "CAD of SDP assembly"),
+              SDP.m("Full Final Assembly.png", "Full assembly of hardware sorter. The four subsystems include (1) vibratory linear feeder to move hardware from the receptacle to the conveyor system (2) dual-lane, differential-speed conveyor system with channels to guide hardware into a single file line and separate each component (3) global shutter camera system to identify hardware and (4) rotating pie to collect each piece of hardware.", "CAD of SDP assembly"),
               SDP.m("PughMatrix.png", "Three designs for separation were evaluated in a Pugh matrix (Conveyor Cascade, Dual Lane Conveyor, and Pick and Place Robot) based on design simplicity, ease of manufacturing and assembly, jamming risk, cost, speed, transport effectiveness, input constraints, and size. The dual lane conveyor wins because of its compactness, superior transport effectiveness, and low cost.", "Pugh matrix"),
               SDP.m("TwoMotorsConveyor.png", "V1 of dual lane conveyor system. Two motors would be placed on each side to drive the orange shafts.", "Two motors conveyor"),
               SDP.m("OneMotorConveyor.png", "V2 of dual lane conveyor system", "One motor"),
@@ -515,11 +515,25 @@
           {
             title: "Prototyping",
             bullets: [
-              "Helped source materials, create BOMs, modify metal parts for, and assemble the first prototype."
-            ],
+              "Helped source materials, create BOMs, modify metal parts for, and assemble each prototype",
+              "Helped integrate conveyor into full system",
+              {
+                text: "Evaluated isolated conveyor performance and combined feeder-conveyor performance",
+                sub: [
+                  "Conveyor separation under ideal conditions: Feedrate was controlled (groups of 3) across 32 trials and 83% of parts exited the system as isolated pieces",
+                  "Conveyor spacing integrated with feeder: 80% of pieces had a gap of at least 1\" in between them across 30 trials"
+                ]
+              }
             media: [
               SDP.m("ConveyorFirstPrototype.jpg", "Initial prototype", "Initial prototype SDP"),
-              SDP.m("SecondBeltTesting.MOV", "Testing of the second belt", "Video of the second belt")
+              SDP.m("SecondBeltTesting.MOV", "Testing of the second belt", "Video of the second belt"),
+              SDP.m("Belts running.mov", "Timing belt tension was adjusted by altering the shaft distances and adding an idley pulley to prevent jumping. There are gaps on either side of the belts because the posts are not secured. Overall, the system needs to be more rigid.", "Video of timing belt"),
+              SDP.m("With feeder.mp4", "Both the feeder and the conveyor are bolted to a board to provide more rigidity. Fences and a slide are on to guide the fasteners.", "Video of initial testing"),
+              SDP.m("Washers.mov", "We increased the clearance on the underside of the fences to let the belt seam through, but washers are slipping under as well.", "Video of washer problem"),
+              SDP.m("Hooks.MOV", "The 3D-printed fences were deflecting, so we added hooks to hold them down. We later added brushes to the undersides of the fences to catch washers.", "Video of the hooks on fences"),
+              SDP.m("Side View Final Conveyor.png", "Final design of conveyor, ISO view", "Final design of conveyor, ISO view"),
+              SDP.m("Top View Finished Conveyor.png", "Final design of conveyor, TOP view", "Final design of conveyor, TOP view"),
+              SDP.m("Full System.MOV", "The full working system", "Video of the full system")
             ]
           }
         ]
