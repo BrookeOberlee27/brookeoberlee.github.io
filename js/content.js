@@ -564,7 +564,7 @@
           {
             title: "Wrench class project",
             bullets: [
-              "Four person engineering team"
+              "Four person engineering team",
               "Goal: design, fabricate, and test a lightweight wrench capable of 290 lb-in torque",
               "Use MATLAB to calculate initial stresses for different shaft cross sections and loading cases",
               {
