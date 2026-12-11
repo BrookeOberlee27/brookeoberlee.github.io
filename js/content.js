@@ -524,6 +524,7 @@
                   "Conveyor spacing integrated with feeder: 80% of pieces had a gap of at least 1\" in between them across 30 trials"
                 ]
               }
+            ]  
             media: [
               SDP.m("ConveyorFirstPrototype.jpg", "Initial prototype", "Initial prototype SDP"),
               SDP.m("SecondBeltTesting.MOV", "Testing of the second belt", "Video of the second belt"),
