@@ -469,7 +469,7 @@
         id: "sdp",
         title: "Senior Design Project: An Automated Hardware Sorter",
         role: "Design Lead, Fall 2026 (Ongoing)",
-        summary: "Designed, built, and integrated a dual-lane, differential-speed conveyor system for an automatic hardware sorter.",
+        summary: "Designed, built, and integrated a dual-lane, differential-speed conveyor system for an automatic hardware sorter",
         tags: ["Dynamic System Design", "Conveyor Analysis", "Prototyping"],
         hero: SDP.p("Full System Picture.jpg"),
         heroAlt: "Initial prototype",
@@ -477,33 +477,33 @@
           {
             title: "Project overview",
             bullets: [
-              "Five person team for our mechanical engineering capston",
-              "Developing a automated hardware sorting system for makerspaces, hobbyists, and small machine shops that uses computer vision to identify and sort fasteners from a mixture.",
+              "Five person team for our mechanical engineering capstone",
+              "Developing a automated hardware sorting system for makerspaces, hobbyists, and small machine shops that uses computer vision to identify and sort fasteners from a mixture",
               "Automatic hardware sorters are available, but they are optimized for high-throughput, industrial spaces. Our device is designed for educational spaces: it\'s compact, affordable, accessible, and safe. Existing, small-scale hardware sorting devices have a limited range of hardware they can sort because they leverage purely mechanical methods for sorting (i.e. sorting based on differences in mass, size, and shape)."
             ],
             media: [
-              SDP.m("PartyMix.jpg", "Miscellaneous hardware discarded in the All Campus Makerspace or recovered from older project teardowns has accumulated in a throw-away bin, dubbed the \"party mix.\" Even though the fasteners are often functional, they are thrown away because manually sorting them is a tedious process. For reference, we estimate that the party mix would cost $42 without shipping to replace. It would take our $250 device only five sorted buckets to break even.", "Party mix")
+              SDP.m("PartyMix.jpg", "Miscellaneous hardware discarded in the All Campus Makerspace or recovered from older project teardowns has accumulated in a throw-away bin, dubbed the \"party mix.\" Even though the fasteners are often functional, they are thrown away because manually sorting them is a tedious process. For reference, we estimate that the party mix would cost $50 without shipping to replace. It would take our $250 device only five sorted buckets to break even.", "Party mix")
             ]
           },
           {
             title: "Ideation, analysis, and design",
             bullets: [
-              "Led the functional decomposition of the system into feeding, singulation, separation, identification, and sorting.",
-              "As design lead, conducted research, evaluated preliminary analysis, and used Pugh matrices to determine the concept for each subsystem.",
+              "Led the functional decomposition of the system into feeding, singulation, separation, identification, and sorting",
+              "As design lead, conducted research, evaluated preliminary analysis, and used Pugh matrices to determine the concept for each subsystem",
               {
                 text: "Lead for singulation and separation subsystem",
                 sub: [
                   "Since the input hardware is of varying size and shape, most existing manufacturing methods to separate individual pieces will not apply.",
-                  "The dual-lane, differential-speed conveyor: Two adjacent conveyor belts, separated by a thin, sub flush dividing wall, run at different speeds. Hardware is deposited onto the first conveyor belt and pushed onto the second belt by a fixed pusher plate mounted to the conveyor frame. The downstream second conveyor belt is moving at a higher speed and picks up each hardware component much faster, allowing the differences in speeds to pull items apart.",
+                  "The dual-lane, differential-speed conveyor: Two adjacent conveyor belts, separated by a thin, sub flush dividing wall, run at different speeds. Hardware is deposited onto the first conveyor belt and pushed onto the second belt by a fence mounted to the conveyor frame. The downstream second conveyor belt is moving at a higher speed and picks up each hardware component much faster, allowing the differences in speeds to pull items apart.",
                   "Co-led analysis to determine belt speeds and tension, shaft sizes, motor torque and speed requirements",
-                  "Designed custom 3D-printed brackets, bearing mounts, dividers, channels, and motor rollers; integrated t-slotted extrusion, bearings, shafts, tensioning hardware, and belts into full assembly.",
-                  "Designed a second iteration to use only one motor and drive the second belt through a belt-pulley transmission.",
+                  "Designed custom 3D-printed brackets, bearing mounts, dividers, channels, and motor rollers; integrated t-slotted extrusion, bearings, shafts, tensioning hardware, and belts into full assembly",
+                  "Designed a second iteration to use only one motor and drive the second belt through a belt-pulley transmission",
                   "The timing pulleys provide a 1:3 speed ratio. Prior analysis indicated that this ratio would produce a minimum 1\" gap between parts."
                 ]
               }
             ],
             media: [
-              SDP.m("Full Final Assembly.png", "Full assembly of hardware sorter. The four subsystems include (1) vibratory linear feeder to move hardware from the receptacle to the conveyor system (2) dual-lane, differential-speed conveyor system with channels to guide hardware into a single file line and separate each component (3) global shutter camera system to identify hardware and (4) rotating pie to collect each piece of hardware.", "CAD of SDP assembly"),
+              SDP.m("Full Final Assembly.png", "Full assembly of the hardware sorter. The four subsystems include (1) vibratory linear feeder to move hardware from the receptacle to the conveyor system (2) dual-lane, differential-speed conveyor system with channels to guide hardware into a single file line and separate each component (3) global shutter camera system to identify hardware and (4) rotating pie to collect each piece of hardware.", "CAD of SDP assembly"),
               SDP.m("PughMatrix.png", "Three designs for separation were evaluated in a Pugh matrix (Conveyor Cascade, Dual Lane Conveyor, and Pick and Place Robot) based on design simplicity, ease of manufacturing and assembly, jamming risk, cost, speed, transport effectiveness, input constraints, and size. The dual lane conveyor wins because of its compactness, superior transport effectiveness, and low cost.", "Pugh matrix"),
               SDP.m("TwoMotorsConveyor.png", "V1 of dual lane conveyor system. Two motors would be placed on each side to drive the orange shafts.", "Two motors conveyor"),
               SDP.m("OneMotorConveyor.png", "V2 of dual lane conveyor system", "One motor"),
@@ -528,9 +528,9 @@
             media: [
               SDP.m("ConveyorFirstPrototype.jpg", "Initial prototype", "Initial prototype SDP"),
               SDP.m("SecondBeltTesting.MOV", "Testing of the second belt", "Video of the second belt"),
-              SDP.m("Belts running.MOV", "Timing belt tension was adjusted by altering the shaft distances and adding an idley pulley to prevent jumping. There were gaps on either side of the belts because the posts were not secured. Overall, the system needed to be more rigid.", "Video of timing belt"),
+              SDP.m("Belts running.MOV", "Timing belt tension was adjusted by altering the shaft distances and adding an idler pulley to prevent jumping. There were gaps on either side of the belts because the posts were not secured. Overall, the system needed to be more rigid.", "Video of timing belt"),
               SDP.m("With feeder.mp4", "Both the feeder and the conveyor are bolted to a board to provide more rigidity. Fences and a slide are on to guide the fasteners.", "Video of initial testing"),
-              SDP.m("Washers.mov", "We increased the clearance on the underside of the fences to let the belt seam through, but washers are slipping under as well.", "Video of washer problem"),
+              SDP.m("Washers.mov", "We increased the clearance on the underside of the fences to let the belt seam through, but washers were slipping under as well.", "Video of washer problem"),
               SDP.m("Hooks.MOV", "The 3D-printed fences were deflecting, so we added hooks to hold them down. We later added brushes to the undersides of the fences to catch washers.", "Video of the hooks on fences"),
               SDP.m("Side View Final Conveyor.png", "Final design of conveyor, ISO view", "Final design of conveyor, ISO view"),
               SDP.m("Top View Finished Conveyor.png", "Final design of conveyor, TOP view", "Final design of conveyor, TOP view"),
