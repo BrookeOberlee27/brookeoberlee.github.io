@@ -211,9 +211,12 @@
               "Co-lead for CNC lathe operations"
             ],
             media: [
-              MAKER.m("Slide10Lathe.jpeg", "CNC lathe", "CNC lathe in the Makerspace"),
-              MAKER.m("YoutubePhoto.png", " ", "Youtube photo"),
-              MAKER.m("TrainingManualMill.jpeg", "Training part for manual mill in progress", "training part"),
+              /* MAKER.m("Slide10Lathe.jpeg", "CNC lathe", "CNC lathe in the Makerspace"), */
+              /* MAKER.m("YoutubePhoto.png", " ", "Youtube photo"), */
+              MAKER.m("Machined Component Iso View.jpeg", "Training part for manual mill", "training part"),
+              MAKER.m("Drawing Top View.jpeg", " ", "training part top view"),
+              MAKER.m("Drawing Side View.jpeg", " ", "training part side view"),
+              MAKER.m("Countersink Operation.jpg", " ", "countersinking operation"),
               MAKER.m("Slide10Tramming.MOV", "Tramming the vise on the CNC mill as part of regular maintenance duties")
             ]
           }
