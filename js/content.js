@@ -198,7 +198,7 @@
       {
         id: "makerspace",
         title: "UMass All Campus Makerspace",
-        role: "Student Staff Member, Part-time",
+        role: "Student staff member, Part-time",
         summary: "Repair and maintain equipment. Advise on student projects related to 3D printing, laser cutting, manual and CNC machining.",
         tags: ["3D Printing", "CNC Lathe", "Manual Mill", "Laser Cutting"],
         hero: MAKER.p("Slide10ManualMill.jpeg"),
@@ -213,7 +213,7 @@
             media: [
               /* MAKER.m("Slide10Lathe.jpeg", "CNC lathe", "CNC lathe in the Makerspace"), */
               /* MAKER.m("YoutubePhoto.png", " ", "Youtube photo"), */
-              MAKER.m("Machined Component Iso View.jpeg", "Training part for manual mill", "training part"),
+              MAKER.m("Machined Component Iso View.jpeg", "Aluminum training part for the manual mill - steel version next!", "training part"),
               MAKER.m("Drawing Top View.jpeg", " ", "training part top view"),
               MAKER.m("Drawing Side View.jpeg", " ", "training part side view"),
               MAKER.m("Countersink Operation.jpg", " ", "countersinking operation"),
