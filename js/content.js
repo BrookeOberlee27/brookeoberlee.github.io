@@ -531,10 +531,10 @@
               SDP.m("Belts running.MOV", "The timing belt tension was adjusted by altering the shaft distances and adding an idler pulley to prevent jumping. There were gaps on either side of the belts because the posts were not secured. Overall, the system needed to be more rigid.", "Video of timing belt"),
               SDP.m("With feeder.mov", "Both the feeder and conveyor are bolted to a board to provide more rigidity. Fences and a slide are on to guide the fasteners.", "Video of initial testing"),
               SDP.m("Washers.mov", "We increased the clearance on the underside of the fences to let the belt seam through, but washers were slipping under as well.", "Video of washer problem"),
-              SDP.m("Added Hooks.mov", "The 3D-printedfences were deflecting, so we added hooks to hold them down. We later added brushes to the undersides of the fences to catch washers.", "Video of the hooks on fences"),
+              SDP.m("Added Hooks.mov", "The 3D-printed fences were deflecting, so we added hooks to hold them down. We later added brushes to the undersides of the fences to catch washers.", "Video of the hooks on fences"),
               SDP.m("Side View Final Conveyor.png", "Final design of conveyor, ISO view", "Final design of conveyor, ISO view"),
               SDP.m("Top View Finished Conveyor.png", "Final design of conveyor, TOP view", "Final design of conveyor, TOP view"),
-              SDP.m("Full Working System.mov", "The fullworking system", "Video of the full system")
+              SDP.m("Full Working System.mov", "The full working system", "Video of the full system")
             ]
           }
         ]
