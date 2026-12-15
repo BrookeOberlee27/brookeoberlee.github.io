@@ -480,7 +480,7 @@
           {
             title: "Project overview",
             bullets: [
-              "Five person team for our mechanical engineering capstone",
+              "Five person team for our mechanical engineering capstone (placed 3rd)",
               "Developing a automated hardware sorting system for makerspaces, hobbyists, and small machine shops that uses computer vision to identify and sort fasteners from a mixture",
               "Automatic hardware sorters are available, but they are optimized for high-throughput, industrial spaces. Our device is designed for educational spaces: it\'s compact, affordable, accessible, and safe. Existing, small-scale hardware sorting devices have a limited range of hardware they can sort because they leverage purely mechanical methods for sorting (i.e. sorting based on differences in mass, size, and shape)."
             ],
